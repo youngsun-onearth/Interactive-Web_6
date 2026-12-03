@@ -98,7 +98,7 @@ export function createAnimalForest(root: HTMLElement, { extended = true }: { ext
   root.innerHTML = `
     <div class="animal-edition__viewport" aria-label="드래그로 회전하고 휠로 확대하는 동물들의 작은 행성"></div>
     <header class="animal-edition__title"><span class="animal-edition__eyebrow">HELLO, LITTLE UNIVERSE ✦</span><h2>동물의 숲<span class="animal-edition__subtitle">우주 에디션</span></h2><p>별빛 사이, 우리만의 작은 행성.<br>오늘은 누구와 우주 산책을 할까요?</p></header>
-    <div class="animal-edition__stamp"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="10" fill="currentColor"/><ellipse cx="20" cy="20" rx="19" ry="6" transform="rotate(-28 20 20)" stroke="#dfcaff" stroke-width="2"/><circle cx="32" cy="7" r="2" fill="#ffe5a2"/></svg><span>LITTLE PLANET<br>NO. 015</span></div>
+    <div class="animal-edition__stamp"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="10" fill="currentColor"/><ellipse cx="20" cy="20" rx="19" ry="6" transform="rotate(-28 20 20)" stroke="#dfcaff" stroke-width="2"/><circle cx="32" cy="7" r="2" fill="#ffe5a2"/></svg><span>LITTLE PLANET<br>NO. 012</span></div>
     <div class="animal-edition__footer"><span class="animal-edition__live"><i></i>오늘도, 행성은 반짝이는 중</span><p><span>드래그</span> 행성 돌리기 <b>·</b> <span>휠</span> 가까이 보기</p></div>
     <div class="animal-edition__loading" role="status">별빛 사이에 작은 행성을 만들고 있어요…</div>`
   const viewport = root.querySelector<HTMLElement>('.animal-edition__viewport')!

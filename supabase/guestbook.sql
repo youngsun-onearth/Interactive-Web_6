@@ -40,4 +40,7 @@ begin
   end if;
 end $$;
 
+-- Refresh the REST API schema after the transaction commits.
+notify pgrst, 'reload schema';
+
 commit;

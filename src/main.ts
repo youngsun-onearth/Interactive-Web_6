@@ -16,8 +16,8 @@ const STAR_COUNT = 100
 type ExampleMode = 'heart' | 'walker' | 'gaze' | 'typing' | 'claw' | 'playground' | 'water' | 'lemonade' | 'snow' | 'doodle-face' | 'rubber-human' | 'shampoo' | 'animal-forest' | 'animal-forest-extended' | 'animal-forest-edition'
 
 // Temporary display settings. Keep the other examples and features available for restoration.
-const VISIBLE_EXAMPLES: readonly ExampleMode[] = ['heart', 'walker', 'gaze', 'typing', 'claw', 'playground', 'water', 'snow', 'rubber-human']
-const SHOW_GUESTBOOK = false
+const VISIBLE_EXAMPLES: readonly ExampleMode[] = ['heart', 'walker', 'gaze', 'typing', 'claw', 'playground', 'water', 'snow', 'rubber-human', 'animal-forest', 'animal-forest-extended', 'animal-forest-edition']
+const SHOW_GUESTBOOK = true
 const SHOW_CAPTURE = false
 
 type FaceExpression = 'neutral' | 'surprised' | 'smile' | 'curious' | 'excited'
@@ -80,9 +80,9 @@ document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
       <button class="example-button" type="button" data-example="shampoo" aria-pressed="false">
         <span>12</span> Shampoo
       </button>
-      <button class="example-button" type="button" data-example="animal-forest" aria-pressed="false"><span>13</span> 동물의 숲</button>
-      <button class="example-button" type="button" data-example="animal-forest-extended" aria-pressed="false"><span>14</span> 동물의 숲 확장판</button>
-      <button class="example-button" type="button" data-example="animal-forest-edition" aria-pressed="false" title="동물의 숲 우주 에디션"><span>15</span> 동물의 숲 우주 에디션</button>
+      <button class="example-button" type="button" data-example="animal-forest" aria-pressed="false"><span>10</span> 동물의 숲</button>
+      <button class="example-button" type="button" data-example="animal-forest-extended" aria-pressed="false"><span>11</span> 동물의 숲 확장판</button>
+      <button class="example-button" type="button" data-example="animal-forest-edition" aria-pressed="false" title="동물의 숲 우주 에디션"><span>12</span> 동물의 숲 우주 에디션</button>
     </nav>
     <div class="stars" aria-hidden="true"></div>
     <section class="bubble-wrap example-panel" data-example-panel="walker" aria-label="뽁뽁이" hidden></section>

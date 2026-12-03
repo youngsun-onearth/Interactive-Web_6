@@ -93,7 +93,7 @@ export function createAnimalForest(root: HTMLElement, { extended = false }: { ex
   root.innerHTML = `
     <div class="animal-forest__viewport" aria-label="드래그로 회전하고 휠로 확대하는 숲 지구본"></div>
     <header class="animal-forest__title"><span class="animal-forest__eyebrow">A LITTLE WORLD OF WONDER</span><h2>${extended ? '동물의 숲 확장판' : '동물의 숲'}<span>작은 지구, 커다란 산책.</span></h2><p>숲 너머에는 어떤 풍경이 기다릴까요?</p></header>
-    <div class="animal-forest__stamp"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M30 8C12 5 5 20 15 29C25 36 35 21 30 8Z" fill="currentColor"/><path d="M10 35L26 14M18 25L16 18M22 21L28 22" stroke="#f4f3df" stroke-width="2" stroke-linecap="round"/></svg><span>FOREST<br>NO. ${extended ? '014' : '013'}</span></div>
+    <div class="animal-forest__stamp"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M30 8C12 5 5 20 15 29C25 36 35 21 30 8Z" fill="currentColor"/><path d="M10 35L26 14M18 25L16 18M22 21L28 22" stroke="#f4f3df" stroke-width="2" stroke-linecap="round"/></svg><span>FOREST<br>NO. ${extended ? '011' : '010'}</span></div>
     <div class="animal-forest__footer"><span class="animal-forest__live"><i></i>오늘도, 숲은 자라는 중</span><p><span>드래그</span> 돌려 보기 <b>·</b> <span>휠</span> 가까이 보기</p></div>
     <div class="animal-forest__loading" role="status">작은 숲을 심고 있어요…</div>`
   const viewport = root.querySelector<HTMLElement>('.animal-forest__viewport')!
